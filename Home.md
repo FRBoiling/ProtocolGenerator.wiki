@@ -1,4 +1,7 @@
 # 项目配置和具体实现操作
+
+当前 2.1.1版本是在vs2017上写的
+
 ## ProtocolGenerator
    
  这是一个自定义生成工具，挂到.code文件上。
@@ -36,6 +39,6 @@
 
 ## Google.Protobuf
 
-这个版本用的是https://github.com/protocolbuffers/protobuf/releases/download/v3.6.0/protobuf-csharp-3.6.0.zip
+这个版本用的源码是https://github.com/protocolbuffers/protobuf/releases/download/v3.6.0/protobuf-csharp-3.6.0.zip
 
 不同于以上这个google源码的是，我这里的工程是基于.net3.5的。
